@@ -135,7 +135,7 @@
     * get : 주소창에 입력정보 공개, 보안(X)
     * post : 입력정보 비공개, 보안(O)
 ### `<input>` 입력 및 선택 양식(inline)
-* `<input type="" name="" value="" id="" class="">
+* `<input type="" name="" value="" id="" class="">`
 * type : 용도에 따른 종류 선택 (ex)비번=password
 * name
     * 입력양식(text, password) : 서버 전송 시 데이터 구분을 위한 개별이름
